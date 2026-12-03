@@ -1,0 +1,36 @@
+# FastFPS Configuration
+# Protects server TPS and boosts client FPS on heavy farms without touching redstone.
+
+item-stacking:
+  enabled: true
+  # Radius in blocks to merge nearby identical dropped items (reduces client FPS lag & entity ticks)
+  merge-radius: 3.5
+
+xp-merging:
+  enabled: true
+  # Radius in blocks to merge XP orbs into one orb (huge FPS boost at XP/Gold/Enderman farms)
+  merge-radius: 4.0
+
+farm-entity-limiter:
+  enabled: true
+  # Maximum excess non-named, non-tamed farm mobs allowed inside a single 16x16 chunk
+  max-mobs-per-chunk: 45
+  # Never remove named mobs, villagers, bosses, armor stands, boats, or minecarts
+  protect-named-and-utility: true
+
+dynamic-distance:
+  enabled: true
+  # Automatically adjusts player simulation/view distance slightly when TPS dips to prevent lag spikes
+  tps-threshold-low: 18.2
+  tps-threshold-recover: 19.5
+  low-tps-view-distance: 6
+  normal-view-distance: 8
+  low-tps-simulation-distance: 4
+  normal-simulation-distance: 6
+
+auto-cleanup:
+  enabled: true
+  interval-seconds: 180
+  # Only removes dropped items older than this many seconds (never deletes fresh drops)
+  min-item-age-ticks: 2400
+  
