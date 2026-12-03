@@ -1,0 +1,18 @@
+name: FastFPS
+version: 1.0.0
+main: com.ayush.fastfps.FastFPS
+api-version: '1.21'
+author: Ayush
+description: TPS protection, smart farm item/XP stacking, and client lag reduction without breaking redstone.
+
+commands:
+  fastfps:
+    description: Check TPS, memory, and reload FastFPS settings
+    usage: /fastfps <status|reload|clean>
+    permission: fastfps.admin
+
+permissions:
+  fastfps.admin:
+    description: Manage FastFPS plugin
+    default: op
+    
